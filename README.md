@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Navid Jaberi, Full-Stack Engineer, Vue / Nuxt / Node.js" width="100%">
+  <img src="assets/header-light.svg" alt="Navid Jaberi, Software Engineer, Vue / Nuxt / Node.js" width="100%">
 </picture>
 
 <p align="center">
@@ -11,13 +11,19 @@
 <a href="https://www.npmjs.com/package/vue-smart-loading-kit"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a>
 </p>
 
-I'm a **Full-Stack Engineer** with 4+ years of professional frontend experience, primarily with **Vue, Nuxt and TypeScript**, alongside React and Next.js. I also build backend features with Node.js, Nitro and PostgreSQL. A few projects show how I work:
+I'm a **Software Engineer** who started learning to code on my own in 2021. I have five years of hands-on web development experience, including 4+ years in professional frontend roles. I work mainly with **Vue, Nuxt and TypeScript**, and I've also built applications with React and Next.js.
 
-- **[Golfam](https://golfamagency.ir)** · As the sole developer, I migrated Golfam from WordPress and WooCommerce to Nuxt 4. I built a filterable catalogue of 150+ billboards and two installable PWAs for customers and staff, which reduced manual work on booking requests and contract registration. I also built Nitro APIs and tested PostgreSQL safeguards for concurrent bookings.
-- **[Vue Smart Loading Kit](https://github.com/navidjaberi/vue-smart-loading-kit)** · I maintain this MIT-licensed Vue 3 and TypeScript library for Nuxt and SSR. I built its CSS-based `v-skeleton` after running into limitations with Vuetify skeletons at Dongi. It includes skeletons, spinners, SmartLoader to reduce loading flicker, and PageProgress, backed by unit, browser and Stryker mutation tests.
+I enjoy working through difficult problems, paying attention to the details and learning along the way. I care about code that's easy to understand, test and maintain. I like getting involved before the first line of code is written, helping shape product ideas and staying involved through development and launch.
+
+At Golfam, I helped shape the product workflows and built the platform across the frontend, APIs and database. That gave me hands-on experience with Node.js, Nitro and PostgreSQL, and I'm continuing to study Node.js to deepen my backend skills. A few projects show how I work:
+
+- **[Golfam](https://golfamagency.ir)** · As the sole developer, I helped shape the booking and contract workflows while rebuilding Golfam's WordPress/WooCommerce platform with Nuxt 4. I built a filterable catalogue of 150+ billboards, separate customer and staff PWAs, and Nitro APIs, reducing manual coordination. I also implemented and tested PostgreSQL safeguards against overlapping confirmed bookings.
+- **[Vue Smart Loading Kit](https://github.com/navidjaberi/vue-smart-loading-kit)** · **Creator & Maintainer.** I started this MIT-licensed Vue 3 and TypeScript library after running into limitations with Vuetify skeletons at Dongi. Its CSS-based `v-skeleton` turns existing rendered components into matching placeholders. It also includes spinners, SmartLoader and PageProgress, supports Nuxt and SSR, and is backed by unit, browser and Stryker mutation tests.
 - **[Dongi](https://dongi.ir)** · I built Nuxt 3 CRM tables with combinable filters that helped 50+ employees find and manage customer records. I also worked on REST API integration and added Schema.org structured data to Quasar/Vue landing pages.
 
-I use Claude Code, OpenAI Codex and GitHub Copilot to speed up development. I review changes and validate them with type checks and automated tests.
+- **[Food Corner](https://github.com/navidjaberi/food-corner)** · My first React project, built during my internship with Next.js, Redux and Firebase. I later rebuilt it with the Next.js 16 App Router, Server Actions and Supabase, including customer ordering and an admin dashboard.
+
+I use Claude Code, OpenAI Codex and GitHub Copilot almost every day. I read and review their output, then validate changes with type checks and automated tests.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
@@ -99,9 +105,9 @@ I use Claude Code, OpenAI Codex and GitHub Copilot to speed up development. I re
 
 ## 🌱 Right now
 
-- Open to **remote frontend and full-stack roles**, especially on teams building with Vue, Nuxt, TypeScript or React.
-- Shipping Golfam and growing the loading kit
-- Writing about frontend on [dev.to](https://dev.to/navidjaberi)
+- Deepening my Node.js and backend skills while building full-stack web products.
+- Continuing to develop Golfam and maintain Vue Smart Loading Kit.
+- Writing about frontend and open source on [dev.to](https://dev.to/navidjaberi).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
