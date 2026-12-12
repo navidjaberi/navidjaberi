@@ -35,21 +35,13 @@ I use Claude Code, OpenAI Codex and GitHub Copilot almost every day. I read and 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://github.com/navidjaberi/vue-smart-loading-kit"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-loading-kit-dark.svg">
-  <img src="assets/card-loading-kit-light.svg" alt="Vue Smart Loading Kit" width="100%">
-</picture></a>
+<a href="https://github.com/navidjaberi/vue-smart-loading-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-loading-kit-dark.svg"><img src="assets/card-loading-kit-light.svg" alt="Vue Smart Loading Kit" width="100%"></picture></a>
 
 <p align="center"><a href="https://www.npmjs.com/package/vue-smart-loading-kit">npm</a> · <a href="https://navidjaberi.github.io/vue-smart-loading-kit/">live demo</a></p>
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://golfamagency.ir"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-golfam-dark.svg">
-  <img src="assets/card-golfam-light.svg" alt="Golfam" width="100%">
-</picture></a>
+<a href="https://golfamagency.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-golfam-dark.svg"><img src="assets/card-golfam-light.svg" alt="Golfam" width="100%"></picture></a>
 
 <p align="center"><a href="https://golfamagency.ir">golfamagency.ir</a> · client project, private code</p>
 
@@ -57,21 +49,13 @@ I use Claude Code, OpenAI Codex and GitHub Copilot almost every day. I read and 
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://github.com/navidjaberi/food-corner"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-food-corner-dark.svg">
-  <img src="assets/card-food-corner-light.svg" alt="Food Corner" width="100%">
-</picture></a>
+<a href="https://github.com/navidjaberi/food-corner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-food-corner-dark.svg"><img src="assets/card-food-corner-light.svg" alt="Food Corner" width="100%"></picture></a>
 
 <p align="center"><a href="https://food-corner-beta-gray.vercel.app/">live demo</a></p>
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/navidjaberi/personal-website"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-website-dark.svg">
-  <img src="assets/card-website-light.svg" alt="Personal website" width="100%">
-</picture></a>
+<a href="https://github.com/navidjaberi/personal-website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-website-dark.svg"><img src="assets/card-website-light.svg" alt="Personal website" width="100%"></picture></a>
 
 <p align="center"><a href="https://navidjaberi.vercel.app">navidjaberi.vercel.app</a></p>
 
